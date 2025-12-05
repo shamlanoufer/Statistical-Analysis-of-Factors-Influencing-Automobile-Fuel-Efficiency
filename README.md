@@ -2,11 +2,11 @@
 # ✨ Statistical Analysis of Factors Influencing Automobile Fuel Efficiency ✨
 
 Welcome to the official repository for the **Statistical Analysis of Factors Influencing Automobile Fuel Efficiency**.
-This project was completed as part of the *Probability and Statistics (IT1212)* module at **SLIIT City University**.
-
+This project was completed as part of the *Probability and Statistics*
 The study examines how key automotive attributes—such as weight, horsepower, displacement, and cylinder count—impacted fuel efficiency between **1970 and 1982**, using the well-known **Auto-MPG dataset**.
 It demonstrates end-to-end statistical analysis: sampling, descriptive statistics, inferential testing, and data interpretation.
 
+![img](https://github.com/shamlanoufer/Statistical-Analysis-of-Factors-Influencing-Automobile-Fuel-Efficiency/blob/8de88cb8a98c4d298e658b67bd6399d45cb83321/MPG.png)
 ---
 
 ## 🚗 Project Overview
